@@ -1,0 +1,9 @@
+{
+  "name": "Essenza — Planner pessoal",
+  "short_name": "Essenza",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f5f1ea",
+  "theme_color": "#f5f1ea",
+  "description": "Seu espaço pessoal para organizar a vida."
+}
